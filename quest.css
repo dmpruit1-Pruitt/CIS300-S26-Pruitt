@@ -1,0 +1,39 @@
+header {
+    background-color: #620a85;
+    color: #000000;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    text-align: center 
+}
+nav {
+    background-color: #b591d4;
+    color: #000000;
+    border: solid 1px #620a85;
+}
+nav ul {
+    list-style: none;
+}
+nav li {
+    display: inline;
+}
+nav a {
+    padding-right: 15px;
+    padding-left: 15px; 
+    font-size: 1em;
+}
+main {
+    background-color:#eee6f8;
+    color: #000000
+}
+.top5 {
+    float:right;
+    width: 30%;
+    background-color: #3b1579;
+}
+.main {
+    float: left;
+    width: 70%
+}
+.homehero {
+    background-image: url(tangerines.jpeg);
+}
