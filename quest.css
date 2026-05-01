@@ -1,6 +1,6 @@
 header {
     background-color: #620a85;
-    color: #000000;
+    color: white;
     padding-top: 15px;
     padding-bottom: 15px;
     text-align: center 
@@ -9,6 +9,7 @@ nav {
     background-color: #b591d4;
     color: #000000;
     border: solid 1px #620a85;
+    text-align: center;
 }
 nav ul {
     list-style: none;
@@ -23,17 +24,75 @@ nav a {
 }
 main {
     background-color:#eee6f8;
-    color: #000000
+    color: #000000;
+    margin-top: 10px;
+    margin-right: 10px;
+    padding: 10px;
+    flex: 3 
+
 }
-.top5 {
-    float:right;
-    width: 30%;
-    background-color: #3b1579;
+aside {
+    flex: 1;
+    background-color: #A7a2f3;
+    margin-top: 10px;
+    border: 2px solid #620a85;
+    padding: 5px;
+
 }
-.main {
-    float: left;
-    width: 70%
+#main {
+    display: grid;
+    grid-template-rows: auto auto auto;
+    gap: 10px;
+    padding: 10px
 }
-.homehero {
-    background-image: url(tangerines.jpeg);
+article {
+    background-color: white;
+    display: grid;
+    grid-template-areas: "section section"
+                         "section section";
 }
+section { 
+    background-color: #b591d4;
+    padding: 20px;
+    border: 2px solid;
+    margin:10px
+
+}
+table { 
+    border: 2px solid #620a85;
+    border-collapse: collapse;
+}
+td {
+    padding: 0.5em;
+    border: 2px solid #620a85;
+    text-align: center;
+
+}
+th {
+    padding: 0.5em;
+    border: 2px solid #620a85;
+
+}
+tr:nth-of-type(odd) {background-color: #A7a2f3;}
+footer {
+    text-align: center;
+    color: white;
+    padding: 10px;
+    float: bottom; 
+    background-color: #620a85;
+}
+footer li {
+    display:inline;
+    padding-right: 10px;
+}
+#wrapper {
+    display: flex 
+}
+form {
+    display:flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 2px;
+    text-align: center;
+}
+

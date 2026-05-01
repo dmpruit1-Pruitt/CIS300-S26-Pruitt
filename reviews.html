@@ -4,9 +4,10 @@
 <title>HallyuQuest Reviews</title>
 <meta charset="utf-8">
 <link rel="stylesheet" href="quest.css">
+<meta name="description" content="The place to find your next K-drama watch complete with lists of new dramas, reviews, and recommendations!">
 </head>
 <body>
-<div id="wrapper">
+
 <header>
     <h1>HallyuQuest</h1>
 </header>  
@@ -21,36 +22,52 @@
 <div>
     <image src="tangerines.jpeg" width=100% height=720></image>
 </div>
+<div id="main">
 <main>
-
-    
     <h2>Reviews</h2>
-    <ul>
-        
-        <li>Strong Woman Do Bong Soon</li>
+    
+        <section>
+        Strong Woman Do Bong Soon
         <p>Air Date: 2/24/17-4/15/17 Genre:Romance/Comedy/Crime</p>
         <p>Do Bong-soon is a woman born with superhuman strength that comes from the long line of women possessing it. when Ahn Min Hyuk, the CEO of ainsoft, a gaming company witnesses her strength he hires her as his personal bodyguard.</p>
         <p>This drama is great bc...</p>
-        <li>Art of Sarah</li>
+        </section>
+        <section>
+        Art of Sarah
         <p>Air Date: 2/13/26 Genre: Mystery/Thriller</p>
         <p>A Korean-American woman's ambition leads her to create a fake luxury brand, targeting the wealthy elite. As she navigates the world of high-end fashion and deception, her scheme unfolds in this gripping crime mystery drama.</p>
         <p>This drama is great bc...</p>
-        <li>Dynamite Kiss</li>
+        </section>
+        <section>
+        Dynamite Kiss
         <p>Air Date: 11/12/25-12/25/25 Genre: Romance/Comedy</p>
         <p>A single woman who disguises herself as a married mom to get a job, and the team leader of a baby products company who falls in love with her.</p>
         <p>This drama is great bc...</p>
-        <li>Spring Fever</li>
+        </section>
+        <section>
+        Spring Fever
         <p>Air Date: 1/5/26-2/10/26 Genre:Romance/Comedy</p>
         <p>Follows Yun Bom, who, after enduring emotional turmoil in Seoul, moves to the small town of Sinsu to begin anew as an exchange teacher. Initially detached and cold toward everything, she gradually opens her heart after meeting Seon Jae Gyu</p>
         <p>This drama is great bc...</p>
-    </ul>
-    
-    
+        </section>
+    <h2> Write A Review!!</h2>
+    <p>Required fields marked with asterisk*</p>
+    <form method="post" action="#">
+        <label for="myName">*Name: </label><input type="text" name="myFName" id="myFName" required>
+        <label for="myEmail">*Email: </label><input type="email" name="myEmail" id="myEmail" required>
+        <label for="myDrama">*K-Drama: </label><input type="text" name="myDrama" id="myDrama" maxlength="50" required>
+        <label for="myRating">*Rating: </label><input type="number" name="myRating" id="myRating" min="1" max="10" required>
+        <label for="myComments">Review: </label><textarea name="myReview" id="myReview" rows="2" cols="30"></textarea>
+        <input type="submit">
+    </form>
 </main>
-<footer>
-    drama info + synopsis from ImDB
-    Copyright &copy;  <a href=mailto:destiny@pruitt.com>destiny@pruitt.com</a>
-</footer>
 </div>
+<footer>
+     <ul>
+    <li>Drama Info/Synopsis from ImDB </li>
+    <li>Copyright &copy; HallyuQuest </li>
+    <li>Contact Us! <a href=mailto:dmpruit1@asu.edu>dmpruit1@asu.edu</a> </li>
+    </ul>
+</footer>
 </body>
 </html>
